@@ -1,0 +1,6 @@
+C:\Users\UCLAB822\source\repos\SEMANA15\MIBIBLIOTECA\bin\Debug\MIBIBLIOTECA.dll
+C:\Users\UCLAB822\source\repos\SEMANA15\MIBIBLIOTECA\bin\Debug\MIBIBLIOTECA.pdb
+C:\Users\UCLAB822\source\repos\SEMANA15\MIBIBLIOTECA\obj\Debug\MIBIBLIOTECA.csproj.AssemblyReference.cache
+C:\Users\UCLAB822\source\repos\SEMANA15\MIBIBLIOTECA\obj\Debug\MIBIBLIOTECA.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB822\source\repos\SEMANA15\MIBIBLIOTECA\obj\Debug\MIBIBLIOTECA.dll
+C:\Users\UCLAB822\source\repos\SEMANA15\MIBIBLIOTECA\obj\Debug\MIBIBLIOTECA.pdb

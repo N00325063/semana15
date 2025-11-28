@@ -1,0 +1,11 @@
+C:\Users\UCLAB822\source\repos\SEMANA15\SEMANA15\bin\Debug\SEMANA15.exe.config
+C:\Users\UCLAB822\source\repos\SEMANA15\SEMANA15\bin\Debug\SEMANA15.exe
+C:\Users\UCLAB822\source\repos\SEMANA15\SEMANA15\bin\Debug\SEMANA15.pdb
+C:\Users\UCLAB822\source\repos\SEMANA15\SEMANA15\bin\Debug\MIBIBLIOTECA.dll
+C:\Users\UCLAB822\source\repos\SEMANA15\SEMANA15\bin\Debug\MIBIBLIOTECA.pdb
+C:\Users\UCLAB822\source\repos\SEMANA15\SEMANA15\obj\Debug\SEMANA15.csproj.AssemblyReference.cache
+C:\Users\UCLAB822\source\repos\SEMANA15\SEMANA15\obj\Debug\SEMANA15.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB822\source\repos\SEMANA15\SEMANA15\obj\Debug\SEMANA15.csproj.Up2Date
+C:\Users\UCLAB822\source\repos\SEMANA15\SEMANA15\obj\Debug\SEMANA15.exe
+C:\Users\UCLAB822\source\repos\SEMANA15\SEMANA15\obj\Debug\SEMANA15.pdb
+C:\Users\UCLAB822\source\repos\SEMANA15\SEMANA15\obj\Debug\SEMANA15.exe.config
